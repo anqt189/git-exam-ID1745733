@@ -14,7 +14,9 @@ The repository initialy contains the following files:
 
 -readme.md
 -This is Github Example Project
--Additional files may be added during the examination
+-readme.md (main project documentaion file)
+-Additional files may be added during the examination (created during exam)
+
 
 Each file must be properly tracked using Git.
 
